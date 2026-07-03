@@ -160,23 +160,6 @@ outbound esp sas: Status: ACTIVE(ACTIVE)
 
 ---
 
-## Contra-medida / consideración de seguridad
-
-### Descripción
-La llave precompartida (`Cisco0757`) usada en este laboratorio es solo de
-demostración. En un entorno productivo debe reemplazarse por una llave
-robusta, rotada periódicamente y nunca versionada en texto plano en un
-repositorio público. Además, se recomienda usar certificados digitales
-(PKI) en lugar de PSK para autenticación en escenarios reales.
-
-### ¿Por qué es importante?
-Una VPN basada en políticas con clave precompartida débil es vulnerable a
-ataques de fuerza bruta offline si un atacante logra capturar el intercambio
-de Fase 1. El grupo Diffie-Hellman 14 y AES 256 mitigan esto, pero la
-fortaleza de la PSK sigue siendo el eslabón más débil.
-
----
-
 ## Diferencia entre VPN basada en políticas y VPN basada en enrutamiento
 
 | Característica | Basada en políticas | Basada en enrutamiento (VTI) |
